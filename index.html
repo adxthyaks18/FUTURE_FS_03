@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12 to 12 Café | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="weather-alert-bar">
+        <p><i class="fas fa-cloud-showers-heavy"></i> It's pouring in Arpookara right now! Come grab a cozy window seat.</p>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-logo">12 to <span>12</span></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Visit Us</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    
+    <header class="hero hero-home">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>A cozy, peaceful place to take a break.</h1>
+                <p>Welcome to 12 to 12. We built a simple space in Arpookara surrounded by plants where you can sit back and relax.</p>
+                <a href="menu.html" class="btn btn-primary">See Our Menu</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container small-container text-center reveal">
+            <span class="section-tag">Welcome</span>
+            <h2 class="section-title">Your Quiet Corner</h2>
+            <p class="human-para">
+                We wanted to create a simple, cozy, and peaceful place where you can easily drop by to rest. Our cafe features plenty of green plants, comfortable outdoor seating, and a calm environment that makes you feel completely at ease.
+            </p>
+        </div>
+    </section>
+
+    <section class="section highlight-bg">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Reviews</span>
+                <h2 class="section-title">What Guests Say</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal delay-1">
+                    <p>"The best spot around to relax after a long day of classes."</p>
+                    <h4>— Student Visitor</h4>
+                </div>
+                <div class="review-card reveal delay-2">
+                    <p>"Love the peaceful garden layout and how cheap the tea options are."</p>
+                    <h4>— Café Guest</h4>
+                </div>
+                <div class="review-card reveal delay-3">
+                    <p>"A wonderful, quiet spot to read a book while it rains outside."</p>
+                    <h4>— Neighborhood Regular</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="section">
+        <div class="container small-container reveal">
+            <div class="text-center">
+                <span class="section-tag">Connect</span>
+                <h2 class="section-title">Share Your Experience</h2>
+                <p class="human-para">We would love to hear your thoughts! Drop your feedback below.</p>
+            </div>
+            <form class="feedback-form" onsubmit="event.preventDefault(); alert('Thank you for your valuable feedback!'); this.reset();">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <textarea rows="4" placeholder="Write your thoughts or review here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-accent">Submit Feedback</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="section highlight-bg">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Our Values</span>
+                <h2 class="section-title">What We Offer</h2>
+            </div>
+            <div class="highlights-grid">
+                <div class="highlight-card reveal delay-1">
+                    <div class="icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Green Ambiance</h3>
+                    <p>Relax under hanging leafy vines and warm fairy lights that look just like a quiet backyard garden patch.</p>
+                </div>
+                <div class="highlight-card reveal delay-2">
+                    <div class="icon"><i class="fas fa-couch"></i></div>
+                    <h3>Cozy Vibe</h3>
+                    <p>Find comfortable wooden tables and peaceful seating areas built specifically for slow afternoons.</p>
+                </div>
+                <div class="highlight-card reveal delay-3">
+                    <div class="icon"><i class="fas fa-tags"></i></div>
+                    <h3>Affordable Pricing</h3>
+                    <p>No high prices here. Our entire menu is built to fit safely into a daily pocket budget.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 12 to 12 Café. All rights reserved.</p>
+        <p class="demo-notice">*This website is built as a demo site for educational purposes and does not represent an actual business operational entity.*</p>
+        <div class="footer-socials">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    
+    <a href="https://wa.me/910000000000?text=Hi!%20I'd%20like%20to%20know%20more%20about%2012%20to%2012%20Café" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
